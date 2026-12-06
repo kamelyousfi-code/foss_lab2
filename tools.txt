@@ -1,3 +1,4 @@
 Moodle - Learning Management System
 GIMP - Image Editing Software
 VLC Media Player - Multimedia Player
+Odoo - Open Source Business Management Software
